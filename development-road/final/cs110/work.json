@@ -93,7 +93,7 @@
     "dailyDraft": {
       "meeting": "CS110-2026-12-08",
       "worked": "We all worked on opening the untiy project and how to download it on the school computer",
-      "next": "",
+      "next": "Work at home to make it smoother to open in school",
       "blocker": "",
       "evidence": ""
     },
@@ -256,6 +256,22 @@
         "worked": "I work on the Main Menu scene and the title scene",
         "next": "Finish the scene",
         "blocker": "navigating unity a lil sow so it takes time",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Create the back story of the game",
+            "due": "2026-11-22T13:18",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-08",
+        "revision": 1,
+        "worked": "We all worked on opening the untiy project and how to download it on the school computer",
+        "next": "Work at home to make it smoother to open in school",
+        "blocker": "",
         "evidence": "",
         "tasks": [
           {
