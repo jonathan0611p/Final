@@ -89,7 +89,14 @@
       "personal": "In my role I will make sure that we are on task and that we start the project",
       "questions": "none for now"
     },
-    "evidence": {},
+    "evidence": {
+      "core": {
+        "result": "",
+        "test": "",
+        "link": "",
+        "done": false
+      }
+    },
     "dailyDraft": {
       "meeting": "CS110-2026-12-15",
       "worked": "I worked on game development, I added the multy house sequense as well as added the images of our furniture to our game.",
