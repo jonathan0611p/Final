@@ -105,6 +105,12 @@
       "save": {
         "result": "The uploaded configuration lists a game manager and data models. A save routine, restoration and invalid-file handling are not demonstrated.",
         "test": "Earn coins or unlock furniture, save, close and reopen → The same progress returns → Not tested; no save data or playable build provided.\nAdditional test: Corrupt a backup test save and reopen → The program offers safe recovery or clear feedback → Not tested; no save file supplied.",
+        "link": ": A, lines 56 and 59: Scripts/Core/DreamHomeModels.cs and Scripts/Core/DreamHomeGameManager.cs. These are referenced source paths only. No save file, recording or commit verified.",
+        "done": false
+      },
+      "branch": {
+        "result": "Game manager and puzzle-controller references are present.",
+        "test": "",
         "link": "",
         "done": false
       }
