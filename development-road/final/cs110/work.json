@@ -101,6 +101,12 @@
         "test": "",
         "link": "",
         "done": false
+      },
+      "save": {
+        "result": "The uploaded configuration lists a game manager and data models. A save routine, restoration and invalid-file handling are not demonstrated.",
+        "test": "Earn coins or unlock furniture, save, close and reopen → The same progress returns → Not tested; no save data or playable build provided.\nAdditional test: Corrupt a backup test save and reopen → The program offers safe recovery or clear feedback → Not tested; no save file supplied.",
+        "link": "",
+        "done": false
       }
     },
     "dailyDraft": {
