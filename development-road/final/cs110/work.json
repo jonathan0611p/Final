@@ -92,7 +92,7 @@
     "evidence": {
       "core": {
         "result": "",
-        "test": "",
+        "test": "Expected result\tObserved result\nPress Play\tHouse scene opens\tPass / Fail\nComplete Level 1\tRewards are received\tPass / Fail\nComplete Level 2\tNext room unlocks\tPass / Fail\nPurchase furniture\tCoins decrease\tPass / Fail\nPlace furniture\tStyle points increase\tPass / Fail\nMeet house requirements\tNext house unlocks\tPass / Fail\nPress Restart\tProgress resets\tPass / Fail\nComplete final house\tEnd-game scene opens\tPass / Fail",
         "link": "",
         "done": false
       }
