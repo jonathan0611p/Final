@@ -91,8 +91,8 @@
     },
     "evidence": {
       "core": {
-        "result": "",
-        "test": "Expected result\tObserved result\nPress Play\tHouse scene opens\tPass / Fail\nComplete Level 1\tRewards are received\tPass / Fail\nComplete Level 2\tNext room unlocks\tPass / Fail\nPurchase furniture\tCoins decrease\tPass / Fail\nPlace furniture\tStyle points increase\tPass / Fail\nMeet house requirements\tNext house unlocks\tPass / Fail\nPress Restart\tProgress resets\tPass / Fail\nComplete final house\tEnd-game scene opens\tPass / Fail",
+        "result": "- Working main menu and scene transitions.\n- Playable Block Blast and Emoji Solitaire minigames.\n- Room and furniture unlocking.\n- Working coins and style points.\n- Furniture organization.\n- Progression between houses and neighborhoods.\n- Restart button and end-game scene.",
+        "test": "Press Play\tHouse scene opens\tPlays\nComplete Level 1\tRewards are received\tPlays\nComplete Level 2\tNext room unlocks\tPlays\nPurchase furniture\tCoins decrease\tPass / Fail\nPlace furniture\tStyle points increase\tPass / Fail\nMeet house requirements\tNext house unlocks\tPass / Fail\nPress Restart\tProgress resets\tPass / Fail\nComplete final house\tEnd-game scene opens\tPass / Fail",
         "link": "",
         "done": false
       }
