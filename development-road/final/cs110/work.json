@@ -116,9 +116,9 @@
       }
     },
     "dailyDraft": {
-      "meeting": "CS110-2026-12-17",
-      "worked": "I finished the in class report and submitted to my personal github",
-      "next": "submit my final project",
+      "meeting": "CS110-2026-12-10",
+      "worked": "Worked on style points and how to add the other minigames, created the code for the multi house idea meaning we move from house to house as we pass the levels",
+      "next": "finish adding details to house and add the solitaire mini game",
       "blocker": "",
       "evidence": ""
     },
@@ -328,6 +328,38 @@
         "revision": 1,
         "worked": "I finished the in class report and submitted to my personal github",
         "next": "submit my final project",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Create the back story of the game",
+            "due": "2026-11-22T13:18",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-01",
+        "revision": 1,
+        "worked": "Deligated the teams task, asked Mio to finish images and helped isaias create the main staring scene",
+        "next": "Incorporate the main scene and add the house and furniture to the game",
+        "blocker": "",
+        "evidence": "",
+        "tasks": [
+          {
+            "title": "Create the back story of the game",
+            "due": "2026-11-22T13:18",
+            "done": false,
+            "result": ""
+          }
+        ]
+      },
+      {
+        "date": "2026-12-10",
+        "revision": 1,
+        "worked": "Worked on style points and how to add the other minigames, created the code for the multi house idea meaning we move from house to house as we pass the levels",
+        "next": "finish adding details to house and add the solitaire mini game",
         "blocker": "",
         "evidence": "",
         "tasks": [
