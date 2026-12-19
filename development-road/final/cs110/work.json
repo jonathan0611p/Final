@@ -143,6 +143,18 @@
         "test": "Inspect mockup at full size → title and graphic readable on shirt → observed: the supplied image contains a prominent, legible shirt graphic. This is visual design evidence only, not evidence of printed merchandise or gameplay.",
         "link": "In merch folder",
         "done": true
+      },
+      "ai-promo": {
+        "result": "he newly supplied pink/coral and blue moving-day illustration has a distinct visual treatment: character carrying a box, moving truck, home and expressive emojis. It communicates the theme and can be submitted as a separate promotional concept. The actual AI tool, prompt, revisions and credits must still be recorded.",
+        "test": "Review image against project theme → recognizable house-moving and emoji-puzzle concept → observed: character, moving scenery and emojis are clear. Label as concept artwork,",
+        "link": "In merch folder",
+        "done": true
+      },
+      "project-mark": {
+        "result": "A pink/coral and blue moving-day illustration has a distinct visual treatment: character carrying a box, moving truck, home and expressive emojis.",
+        "test": "In game main menu shows up.",
+        "link": "merch folder",
+        "done": true
       }
     },
     "dailyDraft": {
