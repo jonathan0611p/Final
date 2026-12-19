@@ -97,10 +97,10 @@
         "done": true
       },
       "levels": {
-        "result": "",
-        "test": "",
-        "link": "",
-        "done": false
+        "result": "All three minigames are now supported by evidence of varying strength: Block Blast shows line-clear scoring in Unity, Memory Match is confirmed working, and Emoji Solitaire has a documented complete win. They have distinct objectives and share the same campaign/reward logic",
+        "test": "Input: Level 1 — Block Blast. Rotate a piece, place a three-cell block in empty cells, fill a row, then reach the score target.\n\nExpected: Placement adds 45 points before other bonuses; a cleared row adds 200; target 950; victory adds 165 coins and opens level 2.\n\nObserved: Game pplayed and coins given",
+        "link": "Runtime/HybridPuzzleController.cs:205, 486–493, 560, 597–602; Runtime/MemoryMatchController.cs:111–113, 332–394; Core/EmojiSolitaireGame.cs:37–38, 111–157; Core/EmojiSolitaireDeals.cs:29",
+        "done": true
       },
       "save": {
         "result": "The uploaded configuration lists a game manager and data models. A save routine, restoration and invalid-file handling are not demonstrated.",
@@ -122,9 +122,27 @@
       },
       "tests": {
         "result": "Editor regression suite and a previous independent validation log. The log reports all five solitaire deals solved (134, 165, 150, 145 and 138 moves), all 52 unique cards preserved, invalid moves leaving state unchanged, and two full three-mode campaign rotations. A controlled rule-mutation fixture reports detecting a same-color stacking defect.",
-        "test": "Normal: Cat Queen onto Smile King. Boundary: only King enters empty tableau; all 52 cards required for victory. Failure: same-color Frog Queen onto Smile King.\n\nExpected: Legal move accepted; boundary checked; illegal move rejected with no changed state.\n\nObserved: Legal move accepted, illegal moved not procced",
-        "link": "",
-        "done": false
+        "test": "Normal: Cat Queen onto Smile King. Boundary: only King enters empty tableau; all 52 cards required for victory. Failure: same-color Frog Queen onto Smile King.\n\nExpected: Legal move accepted; boundary checked; illegal move rejected with no changed state.\n\nObserved: Legal move accepted, illegal moved not processed",
+        "link": "Editor/EmojiSolitaireRegression.cs:13–38, 84–140, 183–219; Core/EmojiSolitaireGame.cs:111–157; VALIDATION.txt; CHECK_PATCH.py",
+        "done": true
+      },
+      "modular": {
+        "result": "separates display, rule classes, game rotation and campaign persistence. The later Solitaire input/design fix replaces Solitaire UI behavior and adds input/smoke-test files without replacing the rule class, house manager, Block Blast or Memory Match. This is a concrete modular revision supported by the archive contents",
+        "test": "Play the revised Solitaire interface, then check that the existing Block Blast and Memory Match levels still load and behave correctly; verify furniture and shared rewards.\n\nExpected: The Solitaire change works and unrelated scoring, purchases and house progression still work.\n\nObserved: Solitaire victory confirms the revised visual interface can reach a win. Block Blast confirms in-game scoring",
+        "link": "Core/MinigameRotation.cs, Core/EmojiSolitaireGame.cs, Runtime/DreamHomeUIController.cs:200–260.",
+        "done": true
+      },
+      "external": {
+        "result": "Sent game to 4 people and download from git was succesful, game opens",
+        "test": "Players get game from downloads\nGame appears and mini games are playable\nGame Opens",
+        "link": "Github",
+        "done": true
+      },
+      "tshirt": {
+        "result": "The uploaded merchandise mockup clearly displays a moving-day graphic on a black T-shirt, hoodie, cap, backpack and mug. Its house, moving boxes, character and emoji symbols reflect the house-moving and puzzle concept. Bright yellow, blue and white typography stands out against black fabric.",
+        "test": "Inspect mockup at full size → title and graphic readable on shirt → observed: the supplied image contains a prominent, legible shirt graphic. This is visual design evidence only, not evidence of printed merchandise or gameplay.",
+        "link": "In merch folder",
+        "done": true
       }
     },
     "dailyDraft": {
